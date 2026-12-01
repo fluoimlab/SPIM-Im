@@ -6,8 +6,9 @@ Selective Plane Illumination Microscope
 _Fluorescence Imaging Laboratory, Kyiv, Ukraine_
 
 <p align="center">
-<img src="4_pic/l_spim_v0.jpg" width="1000"></a>
+<img src="pic/l_spim_v0.jpg" width="1000"></a>
 </p>
+
 __L-SPIM v0__
 
 # L-SPIM v0 parameters overview
@@ -98,8 +99,9 @@ Pylon Viewer v7.2 camera parameters, category __Digital I/O Control__:
 - __Line Source:__ Exposure Active
 
 <p align="center">
-<img src="4_pic/pylon_io_config.png" width="700"></a>
+<img src="pic/pylon_io_config.png" width="700"></a>
 </p>
+
 
 ## Sync
 ### ArdiunoMM
